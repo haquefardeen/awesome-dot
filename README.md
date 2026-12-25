@@ -208,6 +208,7 @@ maintained by [Parity Technologies](https://www.parity.io/). Source code availab
 - [Talisman](https://app.talisman.xyz/portfolio)
 - [Sub.Id](https://sub.id/)
 - [SubWallet](https://web.subwallet.app/)
+- [Fluid](https://fluidwallet.dpdns.org/)
 
 ### Hardware Wallets
 
